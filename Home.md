@@ -5,5 +5,7 @@
 4. send massage template
 # How to install :
 download the clone template .zip or .rar and extraction this file
+</br>
 open Cpanel and upload the files on the file you extracted 
+</br>
 Now it is done you should edit template with your information 

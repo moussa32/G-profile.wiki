@@ -3,3 +3,7 @@
 2. Photo about developer
 3. Skills about developer
 4. send massage template
+# How to install :
+download the clone template .zip or .rar and extraction this file
+open Cpanel and upload the files on the file you extracted 
+Now it is done you should edit template with your information 
